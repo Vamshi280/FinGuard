@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pydantic
+jupyter
+matplotlib
+networkx
